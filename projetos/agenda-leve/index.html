@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Agenda Leve: organize suas tarefas com clareza e simplicidade.">
+  <title>Agenda Leve — organize seu dia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">a.</span> agenda leve</a><a class="portfolio-link" href="../../index.html">Portfólio ↗</a></header>
+    <section class="intro"><p class="eyebrow" id="today"></p><h1>Um passo de cada vez<span>.</span></h1><p>Organize o que importa. O resto pode esperar.</p></section>
+    <section class="board" aria-labelledby="tasks-title">
+      <div class="board-heading"><div><p class="eyebrow">SEU ESPAÇO</p><h2 id="tasks-title">Minha lista</h2></div><p class="progress" id="progress" aria-live="polite">0 tarefas concluídas</p></div>
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-input">Nova tarefa</label>
+        <input id="task-input" name="task" maxlength="90" placeholder="O que você quer fazer?" required>
+        <label class="sr-only" for="category">Categoria</label>
+        <select id="category" name="category" aria-label="Categoria da tarefa"><option>Geral</option><option>Estudo</option><option>Trabalho</option><option>Pessoal</option></select>
+        <button type="submit">Adicionar <span aria-hidden="true">＋</span></button>
+      </form>
+      <div class="filters" role="group" aria-label="Filtrar tarefas"><button class="filter active" data-filter="Todas" aria-pressed="true">Todas</button><button class="filter" data-filter="A fazer" aria-pressed="false">A fazer</button><button class="filter" data-filter="Concluídas" aria-pressed="false">Concluídas</button></div>
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      <p id="empty-state" class="empty-state">Sua lista está livre. Adicione uma tarefa para começar 🌱</p>
+      <footer class="board-footer"><span>Seus dados ficam salvos neste dispositivo.</span><button id="clear-done" class="text-button" type="button">Limpar concluídas</button></footer>
+    </section>
+    <footer class="page-footer">Feito para trazer mais leveza ao dia.</footer>
+  </main>
+</body>
+</html>

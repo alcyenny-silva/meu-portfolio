@@ -1,0 +1,484 @@
+/* Fonte do projeto */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Cores do projeto */
+:root {
+    --azul: #2135A6;
+    --laranja: #E43A12;
+    --branco: #FFFFFF;
+    --texto-principal: #292524;
+    --texto-secundario: #57534E;
+    --borda: #D6D3D1;
+    --erro: #DC2626;
+    --sucesso: #16A34A;
+}
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: var(--branco);
+    color: var(--texto-principal);
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Estrutura da página */
+.container {
+    display: flex;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+/* Área do formulário */
+.area-formulario {
+    width: 51.25%;
+    min-width: 0;
+    padding: 64px;
+    background-color: var(--branco);
+}
+
+/* Cabeçalho */
+.cabecalho {
+    margin-bottom: 48px;
+}
+
+.cabecalho h1 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 30px;
+    margin-bottom: 8px;
+}
+
+.cabecalho p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: var(--texto-secundario);
+}
+
+/* Formulário */
+#formulario {
+    width: 100%;
+}
+
+#formulario h2 {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    margin-bottom: 24px;
+}
+
+/* Organização dos campos */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+}
+
+.campo label {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: var(--texto-secundario);
+    margin-bottom: 4px;
+}
+
+/* Campos de preenchimento */
+.campo input,
+.campo select {
+    width: 100%;
+    min-width: 0;
+    height: 48px;
+
+    padding: 12px 16px;
+
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+
+    background-color: var(--branco);
+    color: var(--texto-principal);
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+
+    transition: border-color 0.2s,
+        box-shadow 0.2s;
+}
+
+/* Texto de orientação */
+.campo input::placeholder {
+    color: #A8A29E;
+}
+
+/* Campo selecionado */
+.campo input:focus,
+.campo select:focus {
+    outline: none;
+    border-color: var(--laranja);
+    box-shadow: 0 0 0 2px #FEE7D6;
+}
+
+/* Campos de seleção */
+.campo select,
+.campo input[type="date"] {
+    cursor: pointer;
+}
+
+/* Mensagens de erro */
+small.erro,
+.campo .erro {
+    display: block;
+    color: var(--erro);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    margin-top: 4px;
+    overflow-wrap: anywhere;
+}
+
+/* Oculta o espaço das mensagens vazias */
+small.erro:empty,
+.campo .erro:empty {
+    margin-top: 0;
+}
+
+/* Campos com preenchimento incorreto */
+.campo input.invalido,
+.campo select.invalido,
+.campo input[aria-invalid="true"],
+.campo select[aria-invalid="true"] {
+    border: 2px solid var(--erro);
+    padding: 11px 15px;
+}
+
+/* Foco nos campos inválidos */
+.campo input.invalido:focus,
+.campo select.invalido:focus,
+.campo input[aria-invalid="true"]:focus,
+.campo select[aria-invalid="true"]:focus {
+    border-color: var(--erro);
+    box-shadow: 0 0 0 2px #FEE2E2;
+}
+
+/* Campos com preenchimento correto */
+.campo input.valido,
+.campo select.valido {
+    border-color: var(--sucesso);
+}
+
+/* Foco nos campos válidos */
+.campo input.valido:focus,
+.campo select.valido:focus {
+    border-color: var(--sucesso);
+    box-shadow: 0 0 0 2px #DCFCE7;
+}
+
+/* Termos de aceitação */
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    margin-top: 48px;
+    margin-bottom: 64px;
+}
+
+/* Caixa de seleção */
+.termos input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+
+    accent-color: var(--laranja);
+    cursor: pointer;
+}
+
+/* Texto dos termos */
+.termos label {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: var(--texto-secundario);
+}
+
+/* Destaque dos termos */
+.termos strong,
+.termos span,
+.termos a {
+    color: var(--laranja);
+    font-weight: 500;
+}
+
+/* Organização dos botões */
+.acoes {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Configuração geral dos botões */
+.acoes button {
+    height: 48px;
+    min-width: 120px;
+
+    padding: 12px 24px;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+
+    cursor: pointer;
+    white-space: nowrap;
+
+    transition: background-color 0.2s;
+}
+
+/* Botão cancelar */
+#btnCancelar,
+.acoes button[type="reset"],
+.acoes .btn-cancelar {
+    width: 123px;
+
+    color: var(--laranja);
+    background-color: var(--branco);
+    border: 1px solid var(--laranja);
+}
+
+#btnCancelar:hover,
+.acoes button[type="reset"]:hover,
+.acoes .btn-cancelar:hover {
+    background-color: #FFF1E8;
+}
+
+/* Botão de inscrição */
+#btnInscricao,
+.acoes button[type="submit"],
+.acoes .btn-inscricao {
+    width: 169px;
+
+    color: var(--branco);
+    background-color: var(--laranja);
+    border: 1px solid var(--laranja);
+}
+
+#btnInscricao:hover,
+.acoes button[type="submit"]:hover,
+.acoes .btn-inscricao:hover {
+    background-color: #C93210;
+}
+
+/* Acessibilidade na navegação por teclado */
+.acoes button:focus-visible,
+.termos input:focus-visible {
+    outline: 2px solid var(--laranja);
+    outline-offset: 3px;
+}
+
+/* Painel lateral */
+.painel-lateral {
+    width: 48.75%;
+    min-width: 0;
+    height: 100vh;
+
+    position: sticky;
+    top: 0;
+
+    padding: 48px;
+    background-color: var(--azul);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 48px;
+}
+
+/* Ilustração */
+.ilustracao {
+    width: 100%;
+    max-width: 500px;
+    min-height: 0;
+    flex-shrink: 1;
+}
+
+.ilustracao img,
+img.ilustracao {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: calc(100vh - 200px);
+    object-fit: contain;
+}
+
+/* Logotipos */
+.logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.logos img,
+img.logos {
+    display: block;
+    width: 212.25px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==================================== */
+/* RESPONSIVIDADE                       */
+/* ==================================== */
+
+/* Notebooks e monitores menores */
+@media (max-width: 1200px) {
+
+    .area-formulario {
+        padding: 40px;
+    }
+
+    .painel-lateral {
+        padding: 32px;
+        gap: 32px;
+    }
+
+    .ilustracao {
+        max-width: 440px;
+    }
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+
+    .container {
+        flex-direction: column-reverse;
+    }
+
+    .area-formulario {
+        width: 100%;
+        padding: 40px;
+    }
+
+    .painel-lateral {
+        position: static;
+
+        width: 100%;
+        height: auto;
+
+        padding: 32px;
+        gap: 24px;
+    }
+
+    .ilustracao {
+        max-width: 320px;
+    }
+
+    .ilustracao img,
+    img.ilustracao {
+        max-height: none;
+    }
+
+    .logos img,
+    img.logos {
+        width: 180px;
+    }
+
+    .termos {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+
+    .area-formulario {
+        padding: 24px 20px;
+    }
+
+    .cabecalho {
+        margin-bottom: 32px;
+    }
+
+    .cabecalho h1 {
+        font-size: 22px;
+        line-height: 28px;
+    }
+
+    .cabecalho p {
+        font-size: 14px;
+        line-height: 21px;
+    }
+
+    .campo {
+        margin-bottom: 20px;
+    }
+
+    .painel-lateral {
+        padding: 24px;
+        gap: 20px;
+    }
+
+    .ilustracao {
+        max-width: 230px;
+    }
+
+    .logos img,
+    img.logos {
+        width: 150px;
+    }
+
+    .termos {
+        margin-top: 32px;
+        margin-bottom: 32px;
+    }
+
+    .termos label {
+        font-size: 14px;
+        line-height: 21px;
+    }
+
+    .acoes {
+        flex-direction: column-reverse;
+        gap: 12px;
+    }
+
+    .acoes button {
+        width: 100% !important;
+    }
+}
+
+/* Celulares menores */
+@media (max-width: 360px) {
+
+    .area-formulario {
+        padding: 24px 16px;
+    }
+
+    .cabecalho h1 {
+        font-size: 20px;
+    }
+
+    .ilustracao {
+        max-width: 200px;
+    }
+
+    .logos img,
+    img.logos {
+        width: 140px;
+    }
+}
