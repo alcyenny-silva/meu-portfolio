@@ -4,7 +4,7 @@ Portfólio pessoal de Alcyenny Silva, estudante de Sistemas de Informação e de
 
 ## Projetos
 
-1. **Portfólio pessoal — Desafio 1 do Programa Trilhas:** primeira versão do site de apresentação. [Ver projeto](index.html).
+1. **Meu portfólio — Desafio 1 do Programa Trilhas:** primeira versão do site de apresentação. [Ver projeto](index.html).
 2. **Formulário de inscrição — Desafio 2 do Programa Trilhas:** formulário responsivo com máscaras e validações em JavaScript. [Ver projeto](projetos/formulario/index.html).
 3. **Agenda Leve — projeto Front-end:** organizador de tarefas com filtros e persistência local. [Ver projeto](projetos/agenda-leve/index.html).
 4. **Casa Maré — projeto Front-end:** página responsiva para um restaurante conceitual, com cardápio filtrável. [Ver projeto](projetos/casa-mare/index.html).

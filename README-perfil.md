@@ -10,7 +10,7 @@ Sou estudante de **Sistemas de Informação** e desenvolvedora Front-end em form
 
 ## Projetos
 
-1. [Portfólio pessoal — Desafio 1 do Programa Trilhas](https://alcyenny-silva.github.io/meu-portfolio/) — primeira versão do meu site de apresentação.
+1. [Meu portfólio — Desafio 1 do Programa Trilhas](https://alcyenny-silva.github.io/meu-portfolio/) — primeira versão do meu site de apresentação.
 2. [Formulário de inscrição — Desafio 2 do Programa Trilhas](https://alcyenny-silva.github.io/meu-portfolio/projetos/formulario/index.html) — interface responsiva com validações e máscaras de entrada.
 3. [Agenda Leve — projeto Front-end](https://alcyenny-silva.github.io/meu-portfolio/projetos/agenda-leve/index.html) — organizador de tarefas com filtros e armazenamento local.
 4. [Casa Maré — projeto Front-end](https://alcyenny-silva.github.io/meu-portfolio/projetos/casa-mare/index.html) — landing page responsiva com cardápio filtrável.
