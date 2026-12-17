@@ -4,10 +4,10 @@ Portfólio pessoal de Alcyenny Silva, estudante de Sistemas de Informação e de
 
 ## Projetos
 
-- **Formulário de inscrição — Desafio 2 do Programa Trilhas:** formulário responsivo com máscaras e validações em JavaScript. [Abrir demonstração](projetos/formulario/).
-- **Agenda Leve:** organizador de tarefas com filtros e persistência local. [Abrir demonstração](projetos/agenda-leve/).
-- **Casa Maré:** página responsiva para um restaurante conceitual, com cardápio filtrável. [Abrir demonstração](projetos/casa-mare/).
-- **Meu portfólio:** site pessoal com páginas de início, sobre, projetos e contato.
+1. **Portfólio pessoal — Desafio 1 do Programa Trilhas:** primeira versão do site de apresentação. [Ver projeto](index.html).
+2. **Formulário de inscrição — Desafio 2 do Programa Trilhas:** formulário responsivo com máscaras e validações em JavaScript. [Ver projeto](projetos/formulario/index.html).
+3. **Agenda Leve — projeto Front-end:** organizador de tarefas com filtros e persistência local. [Ver projeto](projetos/agenda-leve/index.html).
+4. **Casa Maré — projeto Front-end:** página responsiva para um restaurante conceitual, com cardápio filtrável. [Ver projeto](projetos/casa-mare/index.html).
 
 ## Tecnologias
 
@@ -36,6 +36,6 @@ meu-portfolio/
 ## Links
 
 - GitHub: [alcyenny-silva](https://github.com/alcyenny-silva)
-- Portfólio: `https://alcyenny-silva.github.io/meu-portfolio/` (após ativar o GitHub Pages nas configurações do repositório)
+- Portfólio: [alcyenny-silva.github.io/meu-portfolio](https://alcyenny-silva.github.io/meu-portfolio/)
 
 Desenvolvido por **Alcyenny Silva** ☕

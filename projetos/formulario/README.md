@@ -1,5 +1,5 @@
 
-# Formulário de Inscrição — Programa Trilhas
+# Formulário de inscrição | Desafio 2 — Programa Trilhas
 
 ## Sobre o projeto
 

@@ -10,14 +10,13 @@ Sou estudante de **Sistemas de Informação** e desenvolvedora Front-end em form
 
 ## Projetos
 
-- [Portfólio pessoal](https://alcyenny-silva.github.io/meu-portfolio/) — apresentação da minha trajetória e dos meus trabalhos.
-- [Formulário de inscrição — Desafio 2 do Programa Trilhas](https://alcyenny-silva.github.io/meu-portfolio/projetos/formulario/) — interface responsiva com validações e máscaras de entrada.
-- [Agenda Leve](https://alcyenny-silva.github.io/meu-portfolio/projetos/agenda-leve/) — organizador de tarefas com filtros e armazenamento local.
-- [Casa Maré](https://alcyenny-silva.github.io/meu-portfolio/projetos/casa-mare/) — landing page responsiva com cardápio filtrável.
+1. [Portfólio pessoal — Desafio 1 do Programa Trilhas](https://alcyenny-silva.github.io/meu-portfolio/) — primeira versão do meu site de apresentação.
+2. [Formulário de inscrição — Desafio 2 do Programa Trilhas](https://alcyenny-silva.github.io/meu-portfolio/projetos/formulario/index.html) — interface responsiva com validações e máscaras de entrada.
+3. [Agenda Leve — projeto Front-end](https://alcyenny-silva.github.io/meu-portfolio/projetos/agenda-leve/index.html) — organizador de tarefas com filtros e armazenamento local.
+4. [Casa Maré — projeto Front-end](https://alcyenny-silva.github.io/meu-portfolio/projetos/casa-mare/index.html) — landing page responsiva com cardápio filtrável.
 
 ## Onde me encontrar
 
 - GitHub: [@alcyenny-silva](https://github.com/alcyenny-silva)
 - Portfólio: [alcyenny-silva.github.io/meu-portfolio](https://alcyenny-silva.github.io/meu-portfolio/)
 
-> Para exibir este texto na página inicial do GitHub, salve-o como `README.md` em um repositório público chamado `alcyenny-silva`.
